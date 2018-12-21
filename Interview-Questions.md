@@ -1,2 +1,2 @@
 ### 1) Explain the Decorator Pattern.
-![](C:\Users\sharathshilpa\Desktop\Decorato.jpg)
+![](C:\Users\sharathshilpa\Desktop\Decorator.jpg)
