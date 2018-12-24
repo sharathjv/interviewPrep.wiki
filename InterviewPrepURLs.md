@@ -12,3 +12,7 @@
 3) Java Training Videos.
 
 [https://javavids.com/](https://javavids.com/)
+
+4) Good Questions to Ask the Interviewer.
+
+[https://github.com/yangshun/tech-interview-handbook/blob/master/non-technical/questions-to-ask.md](https://github.com/yangshun/tech-interview-handbook/blob/master/non-technical/questions-to-ask.md)
